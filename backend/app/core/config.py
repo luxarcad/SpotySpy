@@ -20,6 +20,10 @@ class Settings(BaseSettings):
 
     @property
     def music_dir(self) -> Path:
-        return (self.media_root / "covers").resolve() 
+        return (self.media_root / "music").resolve()
+
+    @property
+    def covers_dir(self) -> Path:
+        return (self.media_root / "covers").resolve()
 
 settings = Settings()
