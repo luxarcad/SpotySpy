@@ -5,8 +5,8 @@ from fastapi.staticfiles import StaticFiles
 
 from app.core.config import settings
 from app.database.base import Base, engine
-from app.models import music  # noqa: F401 - registra modelos en Base.metadata
-from app.routes import tracks
+from app.models import music  # noqa: F401
+from app.routes import auth, library, playlists, tracks
 
 
 @asynccontextmanager
@@ -28,7 +28,11 @@ app.add_middleware(
 )
 
 app.mount("/covers", StaticFiles(directory=settings.covers_dir, check_dir=False), name="covers")
+
+app.include_router(auth.router)
 app.include_router(tracks.router)
+app.include_router(library.router)
+app.include_router(playlists.router)
 
 
 @app.get("/api/health")

@@ -5,6 +5,9 @@ class Settings(BaseSettings):
     app_name: str = "Spotyspy"
     database_url: str
     secret_key: str
+    jwt_algorithm: str = "HS256"
+    access_token_expire_minutes: int = 60
+    refresh_token_expire_days: int = 14
     cors_origins: str = "http://localhost:5173"
     media_root: Path = Path("./media")
 
