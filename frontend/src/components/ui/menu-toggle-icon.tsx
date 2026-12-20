@@ -1,13 +1,13 @@
 import * as React from "react"
 import { cn } from "@/lib/utils"
 
-interface MenuToggleIconProps extends React.SVGProps<SVGSVGElement> {
+interface MenuToggleIconProps extends React.SVGProps<SVGSVGElements> {
     open: boolean
     duration?: number
 }
 
 export function MenuToggleIcon({
-    open, 
+    open,
     duration = 300,
     className,
     ...props
@@ -20,8 +20,8 @@ export function MenuToggleIcon({
             strokeWidth={2}
             strokeLinecap="round"
             strokeLinejoin="round"
-            className={cn("transmition-transform", className)}
-            style={{ transitionDuration: `${duration}ms` }}
+            className={cn("transition-transform", className)}
+            style={{ transitionDuration: `${duration}ms`}}
             aria-hidden="true"
             {...props}>
                 <path 
@@ -32,21 +32,20 @@ export function MenuToggleIcon({
                         transform: open ? "translateY(6px) rotate(45deg)" : "none",
                     }}/>
 
-                <path 
-                    d="M4 12h16"
-                    className="transition-opacity"
-                    style={{
-                        transitionDuration: `${duration}ms`,
-                        opacity: open ? 0 : 1,
-                    }}/>
-
-                <path 
-                    d="M4 18h16"
-                    className="origin-center transition-all"
-                    style={{
-                        transitionDuration: `${duration}ms`,
-                        transform: open ? "translateY(-6px) rotate(-45deg)" : "none",
-                    }}/>
+                    <path 
+                        d="M4 12h16"
+                        className="transition-opacity"
+                        style={{
+                            transitionDuration: `${duration}ms`,
+                            opacity: open ? 0 : 1,
+                        }}/>
+                        <path 
+                            d="M4 18h16"
+                            className="origin-center transition-all"
+                            style={{
+                                transitionDuration: `${duration}ms`,
+                                transform: open ? "translateY(-6px) rotate(-45deg)" : "none"
+                            }}/>
             </svg>
     )
 }

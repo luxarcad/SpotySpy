@@ -33,11 +33,11 @@ export interface ReadingMorphCardProps {
 const FONT_HREF = "https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap"
 
 const DEFAULT_SCENES: ReadingScene[] = [
-  { src: "/covers/entre_balas_y_besos.jpg", alt: "Portada principal de Entre Balas y Besos" },
-  { src: "/covers/bailando_en_el_caos.jpg", alt: "Portada de Bailando en el Caos" },
-  { src: "/covers/cicatrices_de_fuego.jpg", alt: "Portada de Cicatrices de Fuego" },
-  { src: "/covers/ritmo_prohibido.jpg", alt: "Portada de Ritmo Prohibido" },
-  { src: "/covers/un_mundo_contigo.jpg", alt: "Portada de Un Mundo Contigo" },
+  { src: "/covers/cover1.png", alt: "Portada principal de Entre Balas y Besos" },
+  { src: "/covers/bailando_en_el_caos.png", alt: "Portada de Bailando en el Caos" },
+  { src: "/covers/cicatrices_de_fuego.png", alt: "Portada de Cicatrices de Fuego" },
+  { src: "/covers/ritmo_prohibido.png", alt: "Portada de Ritmo Prohibido" },
+  { src: "/covers/un_mundo_contigo.png", alt: "Portada de Un Mundo Contigo" },
 ]
 
 const DEFAULT_STATS: ReadingStat[] = [
